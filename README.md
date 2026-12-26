@@ -88,67 +88,22 @@ public class Developer {
 
 ---
 
-# 💼 What I Do
 
-<table>
+---
 
-<tr>
+<div align="center">
 
-<td width="50%">
+<img width="100%" src="./developer-banner.webp" alt="Developer Banner"/>
 
-### 💻 Frontend
+### CODE. LEARN. BUILD. EVOLVE.
 
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Responsive Design
-- UI Development
+`Discipline` • `Consistency` • `Innovation`
 
-</td>
+> Push beyond your limits. Build beyond expectations.
 
-<td width="50%">
+</div>
 
-### ⚙ Backend
-
-- Java
-- Node.js
-- Express.js
-- REST APIs
-- MySQL
-- MongoDB
-- Authentication (JWT)
--  Middleware
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-### 🗄 Database
-
-- MySQL
-- MongoDB
-
-</td>
-
-<td width="50%">
-
-### ☁️ Tools 
-
-- Git
-- GitHub
-- Linux
-- VS Code
-
-</td>
-
-</tr>
-
-</table>
+---
 
 ---
 
@@ -327,23 +282,107 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUBHO883&lay
 
 ---
 
-# 📈 Contribution Graph
+
+# ⚡ What I Do
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SUBHO883&theme=tokyo-night&hide_border=true"/>
+### Turning Ideas into Digital Solutions
+
+![Engineering](https://img.shields.io/badge/Software_Engineering-0072FF?style=for-the-badge)
+![Security](https://img.shields.io/badge/Security_First-00C853?style=for-the-badge)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge)
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Full Stack Development
+
+<img src="https://skillicons.dev/icons?i=react,js,nodejs,express"/>
+
+Building modern web applications with responsive
+interfaces and structured backend systems.
+
+- Component-Based Architecture
+- RESTful API Development
+- Authentication & Authorization
+- Responsive Web Applications
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Cybersecurity
+
+<img src="https://skillicons.dev/icons?i=kali,linux"/>
+
+Focused on secure application development
+and identifying security vulnerabilities.
+
+- Web Application Security
+- Secure Authentication
+- Vulnerability Assessment
+- Role-Based Access Control
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Artificial Intelligence
+
+<img src="https://skillicons.dev/icons?i=python"/>
+
+Exploring AI-powered applications and intelligent
+automation through practical development.
+
+- AI Integration
+- Intelligent Automation
+- AI-Powered Applications
+- Continuous Research & Learning
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Software Engineering
+
+<img src="https://skillicons.dev/icons?i=java,mongodb,mysql,git"/>
+
+Developing problem-solving skills and applying
+software engineering principles.
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management
+- Clean & Maintainable Code
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠 Engineering Principles
+
+<div align="center">
+
+| Clean Code | Security | Performance | Scalability |
+|:---:|:---:|:---:|:---:|
+| Maintainability | Secure by Design | Optimization | Modular Design |
+
+</div>
+
+<div align="center">
+
+**Design → Develop → Test → Secure → Deploy → Improve**
 
 </div>
 
 ---
 
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SUBHO883&theme=tokyonight&no-frame=true&no-bg=true&row=2&column=4"/>
-
-</div>
 
 ---
 
