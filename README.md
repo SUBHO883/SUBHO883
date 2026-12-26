@@ -93,10 +93,14 @@ public class Developer {
 
 
 <div align="center">
+<img src="./developer-banner.webp.jpg" width="100%" alt="Developer Banner"/>
 
-<img src="./developer-banner.webp" width="100%" alt="Developer Banner"/>
+<h2>SILENT PROGRESS. UNDENIABLE RESULTS.</h2>
 
-### CODE • LEARN • BUILD • EVOLVE
+<p><b>Discipline • Focus</b></p>
+
+
+<p><i>Let your work become your legacy.</i></p>
 
 </div>
 
