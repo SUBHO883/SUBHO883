@@ -179,21 +179,117 @@ public class Developer {
 
 ---
 
+
 # 📂 Featured Projects
 
-## 🍔 FOODPRISM
+<table>
+<tr>
+<td width="100%">
 
-Modern Food Ordering Website
+## 🍔 FoodPrism — Full Stack Food Ordering Platform
 
-**Tech:** React • JavaScript • CSS • Responsive UI
+![Status](https://img.shields.io/badge/Status-Completed-00C853?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Full%20Stack-0072FF?style=flat-square)
+
+A modern full-stack food ordering platform designed to deliver a seamless, secure and responsive online ordering experience.
+
+### Key Features
+
+- Customer Authentication and Authorization
+- Food Ordering and Checkout System
+- Razorpay Payment Gateway Integration
+- Secure Admin Dashboard
+- Order and Customer Management
+- Two-Factor Authentication (TOTP)
+- Role-Based Access Control
+- Responsive User Interface
+
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=react,js,css,vite,nodejs,express,mongodb,vercel"/>
+
+<br/>
+
+<a href="https://foodprism-pi.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Website-Visit%20FoodPrism-0072FF?style=for-the-badge&logo=vercel"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="100%">
+
+## 🛒 AGORA — E-Commerce Platform
+
+![Status](https://img.shields.io/badge/Status-Completed-00C853?style=flat-square)
+![Type](https://img.shields.io/badge/Type-E--Commerce-0072FF?style=flat-square)
+
+A modern e-commerce web application focused on delivering an intuitive digital shopping experience through responsive design, organized product presentation and user-friendly navigation.
+
+### Project Focus
+
+- Modern E-Commerce Architecture
+- Product Discovery and Shopping Experience
+- Responsive User Interface
+- Reusable Component Architecture
+- Performance-Oriented Development
+- Clean and Scalable Code Structure
+
+**Frontend Technology**
+
+<img src="https://skillicons.dev/icons?i=react,js,vercel"/>
+
+<br/>
+
+<a href="https://agora-badshah5.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Website-Visit%20AGORA-0072FF?style=for-the-badge&logo=vercel"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="100%">
+
+## 🤖 Badshah AI — Artificial Intelligence Platform
+
+![Status](https://img.shields.io/badge/Status-In%20Development-FFA500?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Artificial%20Intelligence-8A2BE2?style=flat-square)
+
+An AI-focused web platform currently under active development, exploring intelligent digital experiences, modern AI integrations and user-centric application design.
+
+### Development Focus
+
+- Artificial Intelligence Integration
+- Intelligent User Interaction
+- Modern AI Interface
+- AI-Powered Productivity
+- Performance and Scalability
+- Continuous Feature Development
+
+> This project is under active development. Features and capabilities are being progressively implemented and improved.
+
+<a href="https://badshah-ai-platform.vercel.app/">
+<img src="https://img.shields.io/badge/Development%20Preview-Explore%20Badshah%20AI-8A2BE2?style=for-the-badge&logo=vercel"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ⚔ Solo Leveling System
+### Project Overview
 
-Gamified Productivity Application
+| Project | Category | Status |
+|---------|----------|--------|
+| FoodPrism | Full Stack Food Ordering | Completed |
+| AGORA | E-Commerce | Completed |
+| Badshah AI | Artificial Intelligence | In Development |
 
-**Tech:** React • XP System • Quests
+---
+
 
 ---
 
