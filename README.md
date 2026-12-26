@@ -91,19 +91,14 @@ public class Developer {
 
 ---
 
+
 <div align="center">
 
-<img width="100%" src="./developer-banner.webp" alt="Developer Banner"/>
+<img src="./developer-banner.webp" width="100%" alt="Developer Banner"/>
 
-### CODE. LEARN. BUILD. EVOLVE.
-
-`Discipline` • `Consistency` • `Innovation`
-
-> Push beyond your limits. Build beyond expectations.
+### CODE • LEARN • BUILD • EVOLVE
 
 </div>
-
----
 
 ---
 
