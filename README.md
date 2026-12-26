@@ -292,17 +292,21 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUBHO883&lay
 ---
 
 
-# 🏆 Achievements
 
-⭐ Java Developer
+# 🏆 GitHub Achievements
 
-⭐ React Developer
+<div align="center">
 
-⭐ Full Stack Learner
+<a href="https://github.com/SUBHO883?tab=achievements">
+  <img src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" width="100" alt="Quickdraw"/>
+</a>
 
-⭐ DSA Enthusiast
+### 🤠 Quickdraw
 
-⭐ Open Source Learner
+[View All GitHub Achievements](https://github.com/SUBHO883?tab=achievements)
+
+</div>
+
 
 ---
 
