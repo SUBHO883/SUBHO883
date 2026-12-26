@@ -154,7 +154,7 @@ A modern full-stack food ordering platform designed to deliver a seamless, secur
 - Razorpay Payment Gateway Integration
 - Secure Admin Dashboard
 - Order and Customer Management
-- Two-Factor Authentication (TOTP)
+- Two-Factor Authentication (OTP)
 - Role-Based Access Control
 - Responsive User Interface
 
@@ -176,10 +176,11 @@ A modern full-stack food ordering platform designed to deliver a seamless, secur
 
 ## 🛒 AGORA — E-Commerce Platform
 
-![Status](https://img.shields.io/badge/Status-Completed-00C853?style=flat-square)
+![Status](https://img.shields.io/badge/Status-In%20Development-FFA500?style=flat-square)
 ![Type](https://img.shields.io/badge/Type-E--Commerce-0072FF?style=flat-square)
+![Deployment](https://img.shields.io/badge/Deployment-Live%20Preview-00C853?style=flat-square)
 
-A modern e-commerce web application focused on delivering an intuitive digital shopping experience through responsive design, organized product presentation and user-friendly navigation.
+A modern e-commerce web application focused on delivering an intuitive digital shopping experience through responsive design, organized product presentation, secure architecture, and user-friendly navigation.
 
 ### Project Focus
 
@@ -190,14 +191,20 @@ A modern e-commerce web application focused on delivering an intuitive digital s
 - Performance-Oriented Development
 - Clean and Scalable Code Structure
 
-**Frontend Technology**
+### Tech Stack
 
-<img src="https://skillicons.dev/icons?i=react,js,vercel"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express,mongodb,mysql,postgres,redis,prisma,docker,git,github,vercel&perline=8"/>
+
+### 🚧 Development Status
+
+AGORA is currently under active development. The live preview is available for exploration, while backend infrastructure, database architecture, security enhancements, API integrations, and performance optimizations are being developed and refined.
+
+Some features may be incomplete or subject to change as the platform evolves toward a production-ready e-commerce solution.
 
 <br/>
 
 <a href="https://agora-badshah5.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Website-Visit%20AGORA-0072FF?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/Live%20Preview-Explore%20AGORA-0072FF?style=for-the-badge&logo=vercel"/>
 </a>
 
 </td>
@@ -206,26 +213,95 @@ A modern e-commerce web application focused on delivering an intuitive digital s
 <tr>
 <td width="100%">
 
-## 🤖 Badshah AI — Artificial Intelligence Platform
+## 🤖 Badshah AI — Advanced Artificial Intelligence Platform
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-FFA500?style=flat-square)
-![Type](https://img.shields.io/badge/Type-Artificial%20Intelligence-8A2BE2?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Generative%20AI-8A2BE2?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Multi--Model%20AI-0072FF?style=flat-square)
+![Deployment](https://img.shields.io/badge/Deployment-Live%20Preview-00C853?style=flat-square)
 
-An AI-focused web platform currently under active development, exploring intelligent digital experiences, modern AI integrations and user-centric application design.
+An advanced artificial intelligence platform under active development, designed to explore large language models, multimodal intelligence, autonomous AI agents, intelligent automation, and scalable AI infrastructure.
 
 ### Development Focus
 
-- Artificial Intelligence Integration
-- Intelligent User Interaction
-- Modern AI Interface
-- AI-Powered Productivity
-- Performance and Scalability
-- Continuous Feature Development
+- Large Language Models (LLMs)
+- Generative Artificial Intelligence (GenAI)
+- Natural Language Processing (NLP)
+- Machine Learning and Deep Learning
+- Transformer-Based Architecture
+- Retrieval-Augmented Generation (RAG)
+- Multimodal AI — Text, Image, Audio and Video
+- AI Agents and Intelligent Automation
+- Multi-Model Integration and Routing
+- Real-Time Web Search and Research
+- Contextual Memory and Personalization
+- AI-Powered Code Generation
+- Voice Recognition and Speech Synthesis
+- Model Training and Fine-Tuning
+- Secure API and Backend Architecture
+- AI Safety and Data Privacy
+- Distributed AI Infrastructure
+- GPU-Accelerated Computing
 
-> This project is under active development. Features and capabilities are being progressively implemented and improved.
+### Current & Planned Tech Stack
+
+**Programming Languages & Frontend**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css,react,nextjs,vite,tailwind&perline=10"/>
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,postgres,mongodb,redis,prisma&perline=8"/>
+
+**Machine Learning & Deep Learning**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=8"/>
+
+- Hugging Face Transformers
+- LangChain
+- LangGraph
+- LlamaIndex
+- NumPy & Pandas
+- NVIDIA CUDA
+- Ollama
+- vLLM
+- ONNX Runtime
+
+**Vector Databases & Knowledge Systems**
+
+- FAISS
+- ChromaDB
+- Pinecone
+- Qdrant
+- pgvector
+
+**Planned AI Model Integrations**
+
+- OpenAI GPT
+- Google Gemini
+- Anthropic Claude
+- Meta Llama
+- DeepSeek
+- Mistral AI
+- xAI Grok
+- Alibaba Qwen
+
+**Cloud, DevOps & AI Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,aws,gcp,azure,git,github,githubactions,vercel&perline=6"/>
+
+### 🚧 Development Status
+
+Badshah AI is currently under active research and development. The live development preview is available for exploration.
+
+AI model integrations, intelligent reasoning systems, backend infrastructure, database architecture, multimodal capabilities, security mechanisms, and scalable AI services are being progressively developed.
+
+The listed technologies represent the current and proposed technical roadmap. Some integrations and capabilities may not yet be available in the live preview.
+
+<br/>
 
 <a href="https://badshah-ai-platform.vercel.app/">
-<img src="https://img.shields.io/badge/Development%20Preview-Explore%20Badshah%20AI-8A2BE2?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/Live%20Preview-Explore%20Badshah%20AI-8A2BE2?style=for-the-badge&logo=vercel"/>
 </a>
 
 </td>
