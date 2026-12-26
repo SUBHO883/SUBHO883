@@ -168,9 +168,9 @@ public class Developer {
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Goals
 
-- ✅ Solve 500+ LeetCode Problems
+- ✅ Solve 300+ LeetCode Problems
 - ✅ Build 10+ Full Stack Projects
 - ✅ Learn Spring Boot
 - ✅ Contribute to Open Source
