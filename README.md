@@ -331,22 +331,6 @@ Clean and Optimized Java Solutions
 
 ---
 
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=SUBHO883&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUBHO883&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"/>
-
-</div>
-
----
-
 # 🔥 GitHub Streak
 
 <div align="center">
