@@ -42,8 +42,6 @@ public class Developer {
 
 ---
 
-
-
 # 🛠 Tech Stack
 
 <div align="center">
@@ -52,15 +50,21 @@ public class Developer {
 
 <img src="https://skillicons.dev/icons?i=python"/>
 
-<img src="https://skillicons.dev/icons?i=react"/>
+<img src="https://skillicons.dev/icons?i=cpp"/>
 
 <img src="https://skillicons.dev/icons?i=js"/>
 
-<img src="https://skillicons.dev/icons?i=typescript"/>
+<img src="https://skillicons.dev/icons?i=ts"/>
 
 <img src="https://skillicons.dev/icons?i=html"/>
 
 <img src="https://skillicons.dev/icons?i=css"/>
+
+<img src="https://skillicons.dev/icons?i=react"/>
+
+<img src="https://skillicons.dev/icons?i=nextjs"/>
+
+<img src="https://skillicons.dev/icons?i=vite"/>
 
 <img src="https://skillicons.dev/icons?i=tailwind"/>
 
@@ -70,22 +74,55 @@ public class Developer {
 
 <img src="https://skillicons.dev/icons?i=express"/>
 
+<img src="https://skillicons.dev/icons?i=fastapi"/>
+
 <img src="https://skillicons.dev/icons?i=mysql"/>
 
+<img src="https://skillicons.dev/icons?i=postgres"/>
+
 <img src="https://skillicons.dev/icons?i=mongodb"/>
+
+<img src="https://skillicons.dev/icons?i=redis"/>
+
+<img src="https://skillicons.dev/icons?i=prisma"/>
+
+<img src="https://skillicons.dev/icons?i=pytorch"/>
+
+<img src="https://skillicons.dev/icons?i=tensorflow"/>
+
+<img src="https://skillicons.dev/icons?i=sklearn"/>
+
+<img src="https://skillicons.dev/icons?i=opencv"/>
+
+<img src="https://skillicons.dev/icons?i=docker"/>
+
+<img src="https://skillicons.dev/icons?i=aws"/>
+
+<img src="https://skillicons.dev/icons?i=azure"/>
+
+<img src="https://skillicons.dev/icons?i=vercel"/>
+
+<img src="https://skillicons.dev/icons?i=githubactions"/>
+
+<img src="https://skillicons.dev/icons?i=kali"/>
+
+<img src="https://skillicons.dev/icons?i=linux"/>
+
+<img src="https://skillicons.dev/icons?i=ubuntu"/>
+
+<img src="https://skillicons.dev/icons?i=powershell"/>
 
 <img src="https://skillicons.dev/icons?i=git"/>
 
 <img src="https://skillicons.dev/icons?i=github"/>
 
-<img src="https://skillicons.dev/icons?i=docker"/>
-
 <img src="https://skillicons.dev/icons?i=vscode"/>
 
-<img src="https://skillicons.dev/icons?i=linux"/>
+<img src="https://skillicons.dev/icons?i=postman"/>
+
+<img src="https://skillicons.dev/icons?i=npm"/>
 
 </div>
-
 ---
 
 
