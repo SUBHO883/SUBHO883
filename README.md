@@ -98,8 +98,6 @@ public class Developer {
 
 <img src="https://skillicons.dev/icons?i=aws"/>
 
-<img src="https://skillicons.dev/icons?i=azure"/>
-
 <img src="https://skillicons.dev/icons?i=vercel"/>
 
 <img src="https://skillicons.dev/icons?i=githubactions"/>
@@ -123,7 +121,6 @@ public class Developer {
 <img src="https://skillicons.dev/icons?i=npm"/>
 
 </div>
----
 
 
 ---
